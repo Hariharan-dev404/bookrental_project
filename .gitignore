@@ -1,0 +1,52 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Frontend (Node / Vite)
+node_modules/
+dist/
+build/
+coverage/
+.npm/
+
+# Backend (Java / Maven)
+target/
+*.class
+*.jar
+*.war
+.gradle/
+
+# Database & Backups
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+database-backups/
+backups/
+
+# Logs & Temporary Files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Uploaded Files & Payment Proofs (preserve public frontend assets)
+uploads/
+pageloft/uploads/
+user-uploads/
+payment-screenshots/
+payment-proofs/
